@@ -1,0 +1,2 @@
+Place both Qwen4-35B-A3B GGUF shards here (e.g. Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf and 00002-of-00002.gguf).
+Keep them on your NVMe SSD so shard 2 (the ~11 GB n-gram table) streams quickly.

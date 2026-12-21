@@ -1,0 +1,12 @@
+Third-Party Notices
+===================
+
+1. RustingStrata v1.5.0
+   Uses RustingStrata by Vasyl Trefilov (RustingStudio/RustingStrata).
+   Licensed under the RustingStrata License 1.0:
+   https://github.com/RustingStudio/RustingStrata
+
+2. NVIDIA CUDA NVRTC Runtime (12.9.86)
+   nvrtc64_120_0.dll and nvrtc-builtins64_129.dll extracted from the official
+   NVIDIA PyPI package nvidia-cuda-nvrtc-cu12==12.9.86.
+   See cuda\License.txt for full NVIDIA CUDA Toolkit EULA terms.

@@ -1,0 +1,6 @@
+# Do not commit huge model weights into Git
+models/*.gguf
+models/*.bin
+models/*.basalt
+models/*.strata
+*.log
